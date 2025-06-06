@@ -1,4 +1,4 @@
-# Installation & Update
+# Installation
 
 The ML4W Hyprland Settings App requires Flatpak:
 
@@ -8,7 +8,7 @@ The ML4W Hyprland Settings App requires Flatpak:
 
 ```
 
-Copy the following command into your terminal to install or update the app:
+Copy the following command into your terminal to install the app:
 
 ```
 bash -c "$(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles-installer/master/setup.sh)"
@@ -20,6 +20,14 @@ After the installation you can start the app from your application launcher or w
 ```
 flatpak run com.ml4w.dotfilesinstaller
 ```
+
+# Update
+
+The Dotfiles Installer will show a banner in case of an available update:
+
+![image](https://github.com/user-attachments/assets/e1f3c0b1-6993-4fca-8d40-ed8bc36a213a)
+
+In that case, please run the installation again to update the app.
 
 # Preferences
 
