@@ -1,10 +1,16 @@
 # Installation
 
-The ML4W Hyprland Settings App requires Flatpak:
+The ML4W Hyprland Settings App requires Flatpak and git:
 
 ```
 # Install Flatpak on your distribution
 # https://flatpak.org/setup/
+
+# Install git for your distribution
+sudo pacman -S git # for Arch
+sudo dnf install git # for Fedora
+sudo zypper install git # for openSuse
+# etc.
 
 ```
 
