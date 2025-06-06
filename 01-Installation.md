@@ -45,8 +45,8 @@ Define the target folder within your home folder for dotfiles to be installed. D
 
 Enter the launch command of your preferred terminal e.g.
 
-* kitty for Kitty
-* alacritty for Alacritty
-* kgx for Gnome Terminal
+* `kitty` for Kitty
+* `alacritty` for Alacritty
+* `kgx` for Gnome Terminal
 
 The Dotfiles Installer installs dotfiles by creating symbolic links from the dotfiles folder to the target directories. You can disable the generation of symbolic links e.g., if you just want to text the Dotfiles Installer configuration, etc.
