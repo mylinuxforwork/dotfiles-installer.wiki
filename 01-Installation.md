@@ -20,3 +20,17 @@ After the installation you can start the app from your application launcher or w
 ```
 flatpak run com.ml4w.dotfilesinstaller
 ```
+
+# Preferences
+
+Click on the menu icon and select Preferences to configure the Dotfiles Installer.
+
+![image](https://github.com/user-attachments/assets/7965a1e3-f0ba-4ab1-8c80-19699e36e5c8)
+
+Define the target folder within your home folder for dotfiles to be installed. Default is .mydotfiles
+
+Enter the launch command of your preferred terminal e.g.
+
+* kitty for Kitty
+* alacritty for Alacritty
+* kgx for Gnome Terminal
