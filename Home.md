@@ -1,3 +1,14 @@
-Welcome to the dotfiles-installer wiki!
+# Dotfiles Installer
 
-![image](https://github.com/user-attachments/assets/acccbafb-416e-4d56-8802-d4d3fe6d37f2)
+> [!IMPORTANT]
+> The application is currently in development. Errors may occur. Please open an issue.
+
+Install dotfiles easily with the Dotfiles Installer. Or if you want to publish your dotfiles with an easy to use installer, provide and share a configuration for the Dotfile Installer.
+
+![image](https://github.com/user-attachments/assets/eb683d91-240a-43c8-8c2b-5d2060e86ec4)
+
+Features:
+
+- Install a local or remote configuration
+- Backup of your current configuration in your .config folder
+- Protect your current customizations
