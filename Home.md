@@ -5,7 +5,7 @@
 
 Install dotfiles easily with the Dotfiles Installer. Or if you want to publish your dotfiles with an easy to use installer, provide and share a configuration for the Dotfile Installer.
 
-![image](https://github.com/user-attachments/assets/eb683d91-240a-43c8-8c2b-5d2060e86ec4)
+![image](https://github.com/user-attachments/assets/8b2390aa-cf8e-4e31-938c-df1500a8c575)
 
 Features:
 
