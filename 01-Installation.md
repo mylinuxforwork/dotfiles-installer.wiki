@@ -42,7 +42,7 @@ In that case, please run the installation again to update the app.
 
 Click on the menu icon and select Preferences to configure the Dotfiles Installer.
 
-![image](https://github.com/user-attachments/assets/7965a1e3-f0ba-4ab1-8c80-19699e36e5c8)
+![image](https://github.com/user-attachments/assets/ad9d2021-dced-47a5-b771-8d4d1ced9117)
 
 Define the target folder within your home folder for dotfiles to be installed. Default is .mydotfiles
 
