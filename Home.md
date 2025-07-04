@@ -1,14 +1,9 @@
 # Dotfiles Installer
 
-> [!IMPORTANT]
-> The application is currently in development. Errors may occur. Please open an issue.
+An advanced configuration of Hyprland for Arch Linux and Fedora based distributions. This package includes an installation script to install and setup the required components.
 
-Install dotfiles easily with the Dotfiles Installer. Or if you want to publish your dotfiles with an easy to use installer, provide and share a configuration for the Dotfile Installer.
+![image](https://github.com/user-attachments/assets/e03956fc-947f-46d2-ad89-8174537023f1)
 
-![image](https://github.com/user-attachments/assets/8b2390aa-cf8e-4e31-938c-df1500a8c575)
+> This Wiki is covering the latest features of the ML4W Dotfiles. Please make sure that the latest version of the ML4W Dotfiles is installed on your system. Follow the installation and update instructions.
 
-Features:
-
-- Install a local or remote configuration
-- Backup of your current configuration in your .config folder
-- Protect your current customizations
+Please open the Docummentation (Wiki) of the ML4W Dotfiles for Hyprland here: https://mylinuxforwork.github.io/dotfiles/
